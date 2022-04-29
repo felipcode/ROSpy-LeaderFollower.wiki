@@ -1,4 +1,3 @@
-# How to
 ## Clone it
 `git clone https://github.com/felipcode/ROSpy-LeaderFollower.git` 
 

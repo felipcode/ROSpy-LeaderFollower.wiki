@@ -1,6 +1,6 @@
-# Welcome to the ROSpy-LeaderFollower wiki!
+## Welcome to the ROSpy-LeaderFollower wiki!
 
-# #Clone it
+## Clone it
 	`git clone https://github.com/felipcode/ROSpy-LeaderFollower.git` 
 
 ## In the WorsSpace folder:
